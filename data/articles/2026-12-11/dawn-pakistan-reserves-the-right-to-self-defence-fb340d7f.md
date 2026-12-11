@@ -1,0 +1,30 @@
+# Pakistan reserves the right to self-defence against cross-border terrorism from Afghanistan, envoy tells UNSC
+
+- Source: Dawn
+- Published: Fri, 11 Dec 2026 10:25:03 +0500
+- Link: https://www.dawn.com/news/2050525/pakistan-reserves-the-right-to-self-defence-against-cross-border-terrorism-from-afghanistan-envoy-tells-unsc
+- Collected: 2026-12-11 06:30:07 UTC
+
+---
+
+UNITED NATIONS: Pakistan has warned that it reserves the right to act in self-defence against cross-border terrorism emanating from Afghanistan, accusing the Taliban of allowing terrorist groups to operate from Afghan soil and destabilise the region.
+Addressing the UN Security Council on Friday, Pakistan’s Permanent Representative Ambassador Syed Haider Shah said more than 4,700 Pakistanis had lost their lives to terrorism originating from Afghanistan over the past three years.
+“Pakistan cannot be expected to indefinitely bear the consequences of cross-border terrorism. We reserve the right to self-defence as and when required to protect our citizens and economic lifelines,” he told the Council during a meeting on the situation in Afghanistan.
+Shah cited the recent attack on the Reko Diq mining project in Pakistan, saying that terrorist groups operating from across the Afghan border had attacked a camp at the site, approximately 20 miles from Afghanistan. Six Pakistanis, two South Africans and one Australian were killed in the attack, he said.
+Despite its security concerns, Pakistan had continued to assist Afghanistan through humanitarian relief, protection for vulnerable Afghans and efforts to revive its economy. These friendly gestures, however, had yet to be reciprocated, he added.
+The ambassador described terrorism as being “at the heart of Afghanistan’s challenges” and expressed concern over what he called a deep nexus between the Taliban and several terrorist organisations, including the Tehreek-i-Taliban Pakistan (TTP), the Balochistan Liberation Army (BLA), its Majeed Brigade, the Balochistan Liberation Front (BLF), ISIL-K, ETIM, Al Qaeda and its affiliates.
+He said these groups were allowed to operate from Afghan territory and were backed by external actors seeking to target Pakistan and destabilise the region.
+Referring to the 17th report of the Monitoring Team for the 1988 Taliban Sanctions Committee, Shah said it had highlighted close relations between Al Qaeda and the Taliban and identified the TTP as the most active terrorist group based in Afghanistan, using Afghan territory as a logistical base for its external activities.
+In a subsequent intervention, the Pakistani envoy accused unnamed countries of supporting terrorist proxies in Afghanistan to undermine Pakistan’s security.
+“The network of terrorist groups operating from Afghan soil, including the TTP, BLA and other affiliated groups, the Majeed Brigade and BLF, continue to receive backing and patronage from our adversaries,” he said.
+He called for an end to the role of external actors in destabilising Afghanistan and urged the Taliban to take “concrete and verifiable actions” against terrorist groups, warning that Pakistan’s legitimate security concerns could not be disregarded.
+Shah also expressed concern over advanced weapons and equipment, including drones, and billions of dollars’ worth of sophisticated arms and ammunition left behind by international forces in Afghanistan, warning that these could fall into the hands of terrorist groups.
+Beyond security concerns, the ambassador painted a grim picture of Afghanistan’s political, humanitarian and economic situation under Taliban rule. He said political inclusivity remained elusive, human rights conditions had deteriorated, restrictions on women and girls continued to worsen, opium poppy cultivation was rising and economic growth was declining.
+He noted that the Humanitarian Needs and Response Plan for Afghanistan remained severely underfunded, with only 34 per cent of the required funding secured. Half of the country’s population remained excluded from society, while arbitrary killings and restrictions on women and girls pointed to a worsening human rights situation, he added.
+The ambassador urged the United Nations Assistance Mission in Afghanistan (UNAMA) to focus on preventing the illicit trade and destabilising accumulation of small arms and light weapons, as well as their diversion within Afghanistan and the region. The mission should also report on the illicit Afghan economy, which facilitates terrorist financing and money laundering through Hundi and Hawala networks, he said.
+Shah said discriminatory policies against women and girls were inconsistent with Islamic values and the Muslim faith, adding that Pakistan had continued to raise the issue through regional platforms and the Organisation of Islamic Cooperation.
+He recalled that Pakistan had hosted millions of Afghan refugees for more than four decades despite inadequate international support, including undocumented Afghans whose presence had raised serious national security concerns. While Pakistan would continue to facilitate vulnerable Afghans, he said, it was time for them to be rehabilitated into the national fabric of their own country. He urged the international community to share the responsibility.
+On future engagement with the Taliban, Shah said Pakistan had participated in the recently concluded meeting of special envoys in Doha and urged the international community to base its approach on conditions on the ground rather than repeated assurances that had remained unfulfilled.
+He called for a comprehensive action plan with clearly defined objectives and a realistic roadmap for engagement with the Taliban, describing it as the only viable pathway towards normalisation.
+“Pakistan seeks a peaceful, stable, sovereign and prosperous Afghanistan,” he said, adding that lasting peace would remain elusive unless the threat of terrorism was effectively neutralised.
+“Without security, there cannot be any economic cooperation and connectivity in the region,” he told the Council.

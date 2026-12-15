@@ -1,0 +1,36 @@
+# Plea seeking framework for ‘administrative devolution’ filed in FCC
+
+- Source: Dawn
+- Published: Tue, 15 Dec 2026 21:13:36 +0500
+- Link: https://www.dawn.com/news/2051423/plea-seeking-framework-for-administrative-devolution-filed-in-fcc
+- Collected: 2026-12-15 19:58:54 UTC
+
+---
+
+ISLAMABAD: A petition filed in the Federal Constitutional Court (FCC) on Tuesday requested the top court to declare the over-centralisation in oversized federating units as a “violation of the fundamental rights of citizens” and sought the development of a framework for administrative reorganisation.
+The petition before the FCC was moved by private citizen Yazdani Qadir — a resident of Khanewal — who sought, through his counsel, Barrister Muhammad Rizwan Raja, the development of a “comprehensive, time-bound national framework for administrative devolution and balanced regional development”.
+The petition asked the court to order the state to develop an effective and meaningful devolution of administrative and financial powers to the local government within Article 140-A of the Constitution.
+The federation, through the law ministry, the Cabinet Division, the Council of Common Interest (CCI) and the chief secretaries of Punjab, Sindh, Khyber Pakhtunkhwa and Balochistan, were named as respondents.
+The petition argued that compelling citizens of far-flung rural districts, such as Rajanpur, Kashmore, Chitral and Turbat, to travel hundreds of kilometres to a distant provincial capital for basic administrative redress, healthcare, educational institutions and appellate justice violated the state’s duty and constituted a constructive denial of Article 9 (the right to life), Article 10-A (access to justice) and Article 14 (human dignity) of the Constitution.
+The petition regretted “14 years of executive inaction” in operationalising the unanimous National Assembly resolution of May 3, 2012 and the Punjab Provincial Assembly resolution of May 9, 2012 calling for the creation of new provinces in southern Punjab on administrative grounds.
+It said this inaction violated Article 4 (right to be dealt with in accordance with law) and the doctrine of legitimate constitutional expectations.
+The petition contended that the persistent refusal of the provincial governments to devolve political, administrative and financial authority to elected local governments, in defiance of Article 140A and binding Supreme Court judgments like the Azad Ali Khan case, proved that oversized provinces have “exceedingly become structurally ungovernable, necessitating immediate enforcement of Article 140A alongside the administrative reorganisation”.
+It further contended that retaining a single mega-province containing more than half of Pakistan’s population (Punjab, with 127.68 million people) alongside vastly smaller federating units “distorted horizontal resource distribution under the National Finance Commission and concentrated public wealth and infrastructure in the metropolitan capitals at the expense of revenue-generating agricultural districts like Khanewal, offending Article 25 (equality of citizens)”.
+The petition requested the FCC to deliberate whether it could direct the federal government and the CCI under Articles 153 and 154 of the Constitution to discharge their constitutional duty of policy formulation by establishing “an independent, non-partisan National Commission on Administrative Reorganisation and New Provinces”.
+The petition contended that extreme administrative over-centralisation across Pakistan’s four provinces, affecting 240m citizens, raised a question of public importance with reference to the enforcement of fundamental rights, thus warranting direct intervention by the FCC under Article 175E(3) of the Constitution.
+It described the federation as a “living covenant designed to bring democratic sovereignty within the tangible reach of every citizen”, adding that “when its constituent units swell beyond rational administrative scale, federalism ceases to empower and begins to alienate”.
+The “sheer administrative unmanageability” of Pakistan’s four provinces was borne out by the official results of the 2023 Digital Population and Housing Census notified by the Pakistan Bureau of Statistics, which demonstrated “extreme demographic concentration alongside vast geographical sprawl”, it said.
+The petition highlighted that under Article 38(a) and (d), the state was bound to secure the well-being of the people by preventing the concentration of wealth and ensuring equitable adjustment of rights between regions.
+In practice, it contended, mega-provinces absorbed “massive” NFC transfers on the strength of their total population, but disproportionately spent their development budgets in provincial capitals and industrial corridors.
+Meanwhile, agricultural districts in southern Punjab, Sindh, southern and northern KP and rural Balochistan suffered acute deficits in literacy, maternal healthcare, clean drinking water and farm-to-market infrastructure, it added.
+The petition argued that severe administrative over-centralisation in oversized federating units, coupled with persistent non-implementation of Article 140A, violated the fundamental rights of citizens residing in remote areas.
+It asked for an institutional mechanism for periodic review of inter-provincial and intra-provincial disparities and administrative viability through the CCI under Article 154 of the Constitution.
+Meanwhile, the FCC is also likely to commence hearings from Dec 17 on a petition challenging the Election Commission of Pakistan’s (ECP) local government election schedule for 21 districts of Punjab and the validity of the Punjab Local Government Act, 2025, it emerged on Tuesday.
+The petition, filed by private citizen Zubair Nawaz Khan on Monday, will be taken up by a two-judge FCC bench, comprising Chief Justice Aminuddin Khan and Justice Aamer Farooq.
+Earlier this month, the ECP announced that polling for the first phase of local government elections in Punjab would be held on Feb 7, 2027.
+The developments come amid a debate over the proposed creation of new provinces.
+Over the past few months, Interior Minister Mohsin Naqvi has whipped up a political storm since he called for the formation of new administrative units in the country, saying the current “system” of governance had “collapsed” and needed a “reset”.
+Last month, Naqvi also floated the idea of holding a referendum to gauge public opinion on the issue, saying the exercise could settle the contentious debate once and for all.
+Meanwhile, PPP Chairman Bilawal Bhutto-Zardari last month opposed the creation of new provinces and the proposed referendum, warning that any “forced” attempt to divide provinces, particularly Sindh, could lead to bloodshed.
+The federal government, however, maintains that a referendum is a legal and constitutional means of gauging public opinion on the creation of new provinces. Last month, Defence Minister Khawaja Asif also said discussions on a possible referendum to create new provinces were expected to take a “definitive shape” by the end of this year, with the process likely to move forward early next year.
+Last week, Naqvi doubled down on his proposal and called on political parties to reach consensus on the matter and pave the way toward a “win-win situation”.

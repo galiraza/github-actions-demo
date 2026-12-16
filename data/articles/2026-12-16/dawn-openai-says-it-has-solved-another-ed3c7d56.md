@@ -1,0 +1,22 @@
+# OpenAI says it has solved another million-dollar math problem
+
+- Source: Dawn
+- Published: Wed, 16 Dec 2026 15:50:16 +0500
+- Link: https://www.dawn.com/news/2051649/openai-says-it-has-solved-another-million-dollar-math-problem
+- Collected: 2026-12-16 12:03:11 UTC
+
+---
+
+OpenAI has said that one of its artificial intelligence (AI) models had proved the Beal conjecture, a major mathematical problem that comes with a $1 million prize, following two other such claims since September.
+The latest claim has not yet been verified by independent researchers, nor have the two others, related to the Navier-Stokes equation and the Riemann hypothesis.
+Beal’s conjecture, formulated in 1993 by the banker and amateur mathematician Andrew Beal, generalises an equation between three terms, each with a different exponent.
+The American Mathematical Society (AMS) offers anyone who solves the problem a $1m prize.
+OpenAI’s proof was successfully translated into Lean, a language that allows the steps of the reasoning to be checked.
+Massachusetts Institute of Technology researcher Andrew Sutherland cautioned in a post on Tuesday that whether OpenAI’s proof is actually “what the papers claim is a separate question, not settled by these checks.”
+In September, OpenAI presented a solution to the Navier-Stokes equation, while in late November, Levent Alpoge, a researcher at rival Anthropic, published a proof of the Riemann hypothesis.
+Those two problems are among the seven Millennium Prize Problems created by the Clay Mathematics Institute, which also offers a $1m prize for their solution.
+Before 2026, only one of the seven problems had a validated proof: the Poincaré conjecture, proved by the Russian mathematician Grigori Perelman in 2002.
+The recent mathematical breakthroughs by powerful AI models have alarmed some in the scientific and cybersecurity communities.
+Encryption protocols that secure communications and data on the internet rely entirely on mathematics.
+The White House and the US National Security Agency, along with several major tech companies, have called for an accelerated transition from current protocols to a new system considered more secure, known as post-quantum cryptography, or PQC.
+PQC is intended to withstand attacks launched with the help of quantum computers, which are far more powerful than current machines and are expected to become widespread in the mid-2030s.

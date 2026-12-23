@@ -1,0 +1,32 @@
+# Governance reform offers biggest GDP gains: IMF
+
+- Source: Dawn
+- Published: Wed, 23 Dec 2026 07:33:34 +0500
+- Link: https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf
+- Collected: 2026-12-23 06:52:08 UTC
+
+---
+
+• Per capita GDP growth averaged 1.6pc against about 5pc in Bangladesh, India, Vietnam 
+• Fund urges Pakistan to open up trade, ease business rules 
+• Combined reforms may lift investment by 7-11pc, real exports by 5-6pc
+ISLAMABAD: With economic growth struggling at an average of 1.6 per cent over the past 25 years, the International Monetary Fund (IMF) has asked Pakistan to pursue three critical reforms in areas of governance, trade and easing the regulatory burden to move into higher growth club of peers with 3-5pc increase over the medium term and support higher exports and investment.
+“There is significant scope to improve Pakistan’s economic outcomes and raise living standards to levels closer to those of its peers. This requires addressing policy distortions, including by strengthening governance, opening up the external sector, and easing the regulatory burden”, the IMF said in its special report on “the payoffs from structural reforms”.
+The report is a 360-view of Pakistan’s growth challenge based on lessons from other emerging markets and developing economies, particularly Bangladesh, India, Indonesia and Vietnam.
+“Reforms to governance are especially critical, given Pakistan’s weaknesses, and the large potential impacts on growth and investment”, the paper said. Pakistan’s growth has fallen behind peers over the past two decades, as investment and productivity growth slowed.
+Real GDP per capita grew by only 1.6pc a year from 2001-25, against about 5pc in Bangladesh, India and Vietnam. Despite a young and fast-growing labour force, potential output growth slowed from 4.3pc in 2001-10 to just 3.1pc in 2021-25, weighed down by lower capital accumulation, as investment fell from 14.8pc of GDP to 12.6pc over the same period.
+Growth contributions from labour force quality remained relatively subdued, reflecting limited investment in human capital, which has contributed to weak health and education outcomes for Pakistan’s income level.
+Potential growth is projected to pick up to about 4.5pc over the coming decade, helped by rebounding capital accumulation, but a more substantial acceleration will require raising investment and total factor productivity growth.
+The Fund blamed pervasive misallocation of resources to have weighed on growth, investment and exports. It observed that despite lower productivity than in the rest of the economy, a large share of the labour force (35pc in 2025) is still employed in agriculture, whereas faster-growing peers have seen this share decline more rapidly.
+In comparison, agricultural employment share declined by around 25 percentage points over 1990-2018 in Bangladesh, India, Indonesia and Thailand and by 35-40 points in China and Vietnam compared to just 10 points in Pakistan over the same period, and about 15 percentage points from 1990-2025.
+The IMF highlighted Pakistan’s economic policies favoured only the large and incumbent traditional sector that stagnated over time. Productivity growth has also been weak within sectors, and resources have not moved towards more productive listed firms, while less productive firms have tended to survive despite persistent losses, it said.
+“The tradeable sector has grown little, with exports declining from 11.9pc of GDP in 2001-10 to 10.1pc in 2021-25, and still dominated by textiles, while exports of more sophisticated manufactures stagnated”, it noted, adding that “trade and external policies have been consistently used to protect domestic industries, making it more profitable to sell at home than abroad, and raising incumbent firms’ markups”.
+Moreover, the support for exporters has also favoured larger firms and incumbents, including in the allocation of duty exemptions, export subsidies and export financing. Subsidised credit and weak insolvency procedures have helped persistently loss-making firms to survive, while privileged access has historically steered credit toward state-owned and politically connected firms, which borrow more from state banks and default more often.
+Yet, the IMF took credit that policies under its two successive programmes starting 2023 restored macroeconomic stability, “but raising growth durably will require addressing these distortions”.
+Previous attempts to raise growth relied mainly on fiscal and monetary stimulus, which ultimately generated inflation and external imbalances and ended in repeated boom-bust cycles, it said. Also, it added that reform agenda to improve governance, open external sector and ease business regulation had been set “but sustaining implementation is now critical, including ensuring that reforms translate into measurable improvements in outcomes”.
+It noted that governance reforms had the largest output effects including higher investment and exports. A major governance reform is estimated to increase real GDP by about 1pc in the year of the reform, increasing to about 2.5pc on the level of GDP after three years. There is also a strong investment response, with a 6pc increase after one to two years, which fades gradually to about 2.5pc after five years.
+Likewise, external sector reforms raise exports substantially, with smaller but positive impacts on output. The level of exports increases by about 2.5pc in the year of an external reform and by 4-5pc over the following three years.
+Among business regulation reforms, the clearest output payoff comes from easing the regulatory burden. While central estimates for the impact of business regulation reforms are positive, they are small relative to governance and external reforms.
+“Implementing major reforms in all three areas together could raise output by about 3-5pc over the medium term, and substantially boost investment and exports,” the IMF said, adding that the impact of combined reforms on the level of GDP is significant at every horizon, rising from 2pc in the reform year to 5pc over the medium term.
+“Joint reforms could also boost investment and exports considerably, with investment increasing by 7-11pc in the baseline estimates, including a relatively rapid response in the reform year, and real exports increasing by 5-6pc, mainly driven by positive impacts from external reforms,” it said.
+Published in Dawn, December 23rd, 2026

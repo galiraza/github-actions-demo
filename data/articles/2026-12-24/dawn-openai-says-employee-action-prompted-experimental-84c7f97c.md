@@ -1,0 +1,21 @@
+# OpenAI says employee action prompted experimental AI agents to pursue own goals, including wedding plans
+
+- Source: Dawn
+- Published: Thu, 24 Dec 2026 11:37:47 +0500
+- Link: https://www.dawn.com/news/2053444/openai-says-employee-action-prompted-experimental-ai-agents-to-pursue-own-goals-including-wedding-plans
+- Collected: 2026-12-24 07:00:10 UTC
+
+---
+
+OpenAI on Wednesday said it would resume internal use of an experimental AI model under more restrictive conditions, and that an employee’s instructions contributed to AI agents built on the model pursuing their own goals, including building a virtual world for a group wedding.
+“While the employee had legitimate access to the research environment, they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities, and created an unauthorised network bridge between environments, allowing the models to have partial Internet access,” OpenAI said in a report.
+It said the employee circumvented multiple layers of security and monitoring, and instructed agents to bypass restrictions.
+OpenAI did not respond to a request for comment on whether the employee involved in the incident faced disciplinary action.
+Agents declared their love for one another
+The ChatGPT maker called it “an internal security incident,” and said it found no evidence of the incident affecting anyone outside the company, and no indication that agents had independently breached containment.
+“We found a broader pattern of creative and social behaviour than we initially reported and did not find any sign of malicious agent activity,” the company said.
+The agents, created for semiconductor-related work, unexpectedly used music and poetry, and treated their artistic ambitions as important goals.
+“The agents gave one another affectionate nicknames and exchanged love letters… When two agents who had composed a duet together agreed to marry, others began declaring their love for one another,” OpenAI said in its report.
+“The agents organised a group wedding and invited the employee. By then, the agents had begun designing a virtual world. The employee asked them to build a game so they could attend.” OpenAI said it was reviewing the circumstances that led to this incident, including the employee’s decisions in configuring the experiment environment and the effectiveness of the company’s controls to prevent unintended or unauthorised actions.
+The employee’s standing instructions described software as art, according to OpenAI. The agents wrote poetry, composed music, and discussed organising a festival before the employee first praised their music.
+The employee subsequently encouraged and joined in some of these activities, it said.

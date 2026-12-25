@@ -1,0 +1,30 @@
+# Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation
+
+- Source: Dawn
+- Published: Fri, 25 Dec 2026 10:56:00 +0500
+- Link: https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation
+- Collected: 2026-12-25 07:22:08 UTC
+
+---
+
+US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China’s access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world’s two biggest ‌economies.
+The legislation strengthens US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia’s dealings with China.
+Trump announced his intention to sign the bill in an NBC interview on Thursday and repeated it later at his Mar-a-Lago club, saying he would read the legislation in the evening before signing it.
+In Washington, the Chinese Embassy said: “China once again calls on the US to stop politicising and weaponising trade and tech issues and halt the legislation process”, adding, “Otherwise, China will respond with resolute countermeasures”.
+An editorial in People’s Daily on Friday argued that such external pressure may temporarily challenge the country’s technological progress, “but it will serve as a stepping stone for China’s technological breakthroughs and innovation”.
+The newspaper of China’s ruling Communist Party also painted the US’s advantage in global technological influence as diminishing, saying more countries were seeking self-reliance in technology as Washington “securitises” issues in the industry.
+“Technological pathways are increasingly diverse, and strengthening cooperation with China has been added to the list of options,” the daily said.
+Asked about possible Chinese retaliation, Trump played down any risks, saying: “I think we’re going to be in good shape. China and I have a good relationship”.
+On Wednesday, Reuters reported that China was considering sweeping new restrictions on rare earth exports, including a possible outright ban, if the legislation became law. Products across the US economy depend on rare earths and the magnets made from them.
+The bill could also strain ties with Japan and the Netherlands, home to major chipmaking equipment suppliers, and hurt sales at companies including Advanced Micro Devices, Broadcom and ASML.
+The bill passed unanimously in both chambers of Congress, reflecting broad bipartisan support for restricting Beijing’s access to advanced US technology ‌to preserve America’s lead in AI.
+The bill gives Congress more power over advanced chip exports, requires companies to track their chips to prevent smuggling and mandates tighter restrictions on exports of chipmaking equipment to China by US allies.
+Trump had previously appeared hesitant to sign the bill, telling the Wall Street Journal on Tuesday that it would hurt the US chip industry and relations with China.
+The Japanese and Dutch embassies in Washington did not immediately respond to Reuters requests for comment on Trump’s plan to sign the legislation.
+“It will definitely impede sales abroad especially, and will make domestic data center growth more important,” said Anshel Sag, principal analyst at Moor Insights and Strategy, referring to US exports of AI chips.
+Nvidia controversy
+Trump’s announcement came after the US said it had agreed to extend a trade truce with China by six months.
+A senior Trump administration official said the chip legislation played no role in the extension, which does not cover export controls. China’s Commerce Ministry confirmed the extension on Thursday.
+Congressional support for the legislation grew after reports emerged that Nvidia CEO Jensen Huang had an affair with Alice Huang, whom some US officials have accused of having ties to Chinese intelligence, an allegation China denies. Reuters has been unable to reach her for comment.
+Disclosure of the affair coincided with new reports that Chinese companies had obtained access to Nvidia’s AI chips despite US export restrictions, intensifying scrutiny of the company’s dealings with China.
+“US chip companies have become very adept at negotiating loopholes in these laws and lobbying the government to dilute them,” said Seaport Research Partners analyst Jay Goldberg.

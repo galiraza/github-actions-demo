@@ -1,0 +1,40 @@
+# Ousted Bangladesh PM Sheikh Hasina reaches Indian border for risky return as deadly violence erupts
+
+- Source: Dawn
+- Published: Mon, 28 Dec 2026 11:27:25 +0500
+- Link: https://www.dawn.com/news/2054337/ousted-bangladesh-pm-sheikh-hasina-reaches-indian-border-for-risky-return-as-deadly-violence-erupts
+- Collected: 2026-12-28 07:41:47 UTC
+
+---
+
+Bangladesh’s ousted Prime Minister Sheikh Hasina made her first public appearance since 2024 at the Indian border on Monday, ahead of a planned return home from self-imposed exile, as violence flared in her nation, leaving at least one dead and 20 injured.
+The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence.
+Hasina smiled and waved to reporters as she stepped out of a car at Benapole, and was dressed in a trademark green handwoven sari, with its loose end draped over her head.
+“I will try my best to return, I want to go back home. I want all international organisations to help me return to my country,” Hasina told reporters in Bengali at the border, flanked by Indian security officials and party leaders.
+Hundreds of supporters of Hasina’s banned Awami League party, many exiled since 2024, gathered before dawn in Kolkata, about 90 km (56 miles) from the border, before setting off in more than a dozen vehicles towards the Petrapole-Benapole crossing.
+No images of her departure have been shared and Hasina has not been seen in public since her exile.
+Government supporters protesting her return detonated three crude bombs on the Bangladeshi side of the border, according to a Reuters witness.
+More than 1,500 security personnel, including female police officers, were deployed at Benapole alongside a prison van, Border Guard Bangladesh officer Golam Mohammad Saiful Alam Khan said. Army troops were also deployed along the border, where tanks were seen.
+In separate clashes near Hasina’s stronghold of Gopalganj, at least one person was killed and more than 20 injured, a hospital official said.
+Bangladesh’s home ministry did not immediately reply to an email seeking comment.
+“About 20 to 25 people with bullet injuries have been admitted. Several are in critical condition in the operating theatre, with one brought dead,” said Mujibur Rahman, director of Gopalganj Medical College Hospital.
+“More patients are still arriving in small groups of three or four.”
+Prime Minister Tarique Rahman’s government has demanded Hasina’s formal extradition from India and said she faces arrest if she returns. Rahman has called an urgent meeting with other political parties in Dhaka, his office said.
+Hasina will be detained immediately if she enters Bangladesh, and authorities will move to enforce her death sentence, a Bangladeshi official said on Sunday. Clashes between her supporters and security forces have killed nearly a dozen people this month.
+Naziul Khan, 33, an Awami League member, flew in from Australia late on Sunday to join the gathering.
+“Our leader is facing capital punishment but still willing to go. There is no reason she should not be allowed to go,” Khan said.
+Senior Awami League leader Hasan Mahmud told Reuters Hasina had reached West Bengal from New Delhi and was heading towards the border.
+Fears of more unrest
+Hasina dominated Bangladeshi politics for decades, serving as prime minister for about 20 years. Her planned return threatens further unrest in the country of 175 million, still grappling with political divisions and violence following her ouster.
+Bangladesh’s State Minister for Foreign Affairs Shama Obaed said on Sunday that formal extradition was the only acceptable route for Hasina and other convicted former officials returning from India.
+“There is no other way for Sheikh Hasina or others like her currently staying in India to return,” she told reporters in Dhaka.
+A police sub-inspector was shot dead on Sunday during clashes with Awami League activists in the border district of Jashore.
+Bangladesh Railway cancelled 27 train services nationwide until month’s end, citing security concerns.
+Shops on both sides of the Petrapole-Benapole border were ordered shut, crossings suspended and security personnel deployed to patrol the area, even as hoardings welcoming Hasina were put up on the Indian side.
+Uprising
+The daughter of independence leader Sheikh Mujibur Rahman, Hasina told Reuters in July she wanted to return to challenge the legitimacy of the cases against her and boost the morale of Awami League workers who stayed after party leaders fled.
+Anger over government job quotas, arrests of political opponents and restrictions on free speech fuelled the 2024 student-led uprising. Hasina fled to India as protesters marched on her Dhaka residence.
+As many as 1,400 people were killed during the uprising and its immediate aftermath, the United Nations Human Rights Office estimated.
+In November 2025, a Bangladeshi tribunal sentenced Hasina to death in absentia for crimes against humanity, finding her guilty of ordering lethal force against protesters.
+Hasina denied ordering the crackdown and called the verdict politically motivated.
+Her Awami League was barred from last February’s election, won by Rahman’s Bangladesh Nationalist Party.
